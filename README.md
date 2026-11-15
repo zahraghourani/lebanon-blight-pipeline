@@ -45,7 +45,7 @@ docs/               diagrams, report, slides
 ## How to run
 
 ```
-git clone https://github.com/YOUR-USERNAME/lebanon-blight-pipeline.git
+git clone https://github.com/zahraghourani/lebanon-blight-pipeline.git
 cd lebanon-blight-pipeline
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
