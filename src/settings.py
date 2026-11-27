@@ -21,6 +21,10 @@ START_YEAR = 2015
 END_YEAR = 2026
 DATA_DELAY_DAYS = 6
 
+# One weather model for the whole period. The default "best_match" mixes ERA5,
+# ERA5-Land and ECMWF IFS (available from 2017), which puts a step in the series at 2017.
+WEATHER_MODEL = "era5_land"
+
 LOCAL_TZ = "Asia/Beirut"
 USER_AGENT = "DSC620 student project, LAU (Zahra El Ghourani)"
 

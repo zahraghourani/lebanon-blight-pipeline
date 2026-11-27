@@ -10,7 +10,8 @@ import time
 from datetime import date, datetime, timedelta, timezone
 
 from src.extract.http import get_with_retry
-from src.settings import DATA_DELAY_DAYS, END_YEAR, START_YEAR, WEATHER_RAW_DIR
+from src.settings import (DATA_DELAY_DAYS, END_YEAR, START_YEAR, WEATHER_MODEL,
+                          WEATHER_RAW_DIR)
 
 log = logging.getLogger(__name__)
 
@@ -43,6 +44,7 @@ def extract_weather(towns, today=None):
                 "start_date": start.isoformat(),
                 "end_date": end.isoformat(),
                 "hourly": "temperature_2m,relative_humidity_2m",
+                "models": WEATHER_MODEL,
             }
             resp = get_with_retry(URL, params=params)
             path = WEATHER_RAW_DIR / f"{town.geonameid}_{year}.json"
