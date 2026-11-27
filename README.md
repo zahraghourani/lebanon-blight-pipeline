@@ -31,7 +31,7 @@ python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env               # Windows: copy .env.example .env
-python run_pipeline.py             # about 3 to 5 minutes: 121 downloads
+python run_pipeline.py             # about 8 minutes: 121 downloads
 python dashboard/app.py            # then open http://127.0.0.1:8050
 python -m pytest                   # unit tests
 ```
